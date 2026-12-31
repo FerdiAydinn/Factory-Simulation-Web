@@ -1,0 +1,18 @@
+# Frontend bağımlılıkları
+node_modules/
+client/node_modules/
+
+# .NET derleme ve yayın çıktıları
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+
+# Çalışma zamanı verileri ve loglar
+App_Data/
+*.log
+
+# Arşivler
+*.zip
